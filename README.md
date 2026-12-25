@@ -16,7 +16,7 @@ Night delivery is not profitable at the observed operating footprint. Since laun
 - [AI judgment log](report/ai_judgment.md)
 - [Three-line submission summary](report/submission_summary.txt)
 
-Public dashboard link: to be added after Streamlit deployment.
+- [Live Streamlit dashboard (no login required)](https://zippto-night--owl.streamlit.app/)
 
 ## Reproduce locally
 
@@ -42,9 +42,12 @@ Create a Gemini API key in Google AI Studio. Set it in the local terminal before
 
 ```powershell
 $env:GEMINI_API_KEY = "YOUR_ACTUAL_KEY"
+$env:GEMINI_MODEL = "gemini-3.1-flash-lite"
 ```
 
-For hosting, configure `GEMINI_API_KEY` in Streamlit's secret settings. The model is configurable via `GEMINI_MODEL` (default `gemini-helium`). Never commit credentials. The app clearly labels offline fallback if the API is unavailable. The provider receives only the business question and allowed query options; the dashboard computes results using validated plans and verified local data, not generated numbers.
+For hosting, configure `GEMINI_API_KEY` and `GEMINI_MODEL = "gemini-3.1-flash-lite"` in Streamlit's secret settings. This model was verified on the public deployment on 25 December 2026. The app's default model is `gemini-helium` if no override is configured. Never commit credentials. The app clearly labels offline fallback if the API is unavailable. The provider receives only the business question and allowed query options; the dashboard computes results using validated plans and verified local data, not generated numbers.
+
+**Live validation:** The question “Which city has the worst night margin?” returned Hyderabad (−₹52.14 per order), labelled `Gemini + verified metric query`, matching Q7.
 
 ## Methodology
 
