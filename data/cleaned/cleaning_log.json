@@ -1,0 +1,16 @@
+{
+  "raw_rows": 340249,
+  "raw_utc_rows": 102224,
+  "raw_legacy_pos_rows": 102224,
+  "exact_duplicates_removed": 1133,
+  "unmapped_city_rows": 0,
+  "test_orders_removed": 911,
+  "cross_system_order_id_dups_removed": 2558,
+  "total_duplicate_rows_removed": 3691,
+  "refund_linked_to_delivered": 10005,
+  "refund_total_unique_base_ids": 10005,
+  "final_cleaned_rows": 335647,
+  "delivered_orders": 316981,
+  "refunded_rows": 10005,
+  "cancelled_rows": 8661
+}

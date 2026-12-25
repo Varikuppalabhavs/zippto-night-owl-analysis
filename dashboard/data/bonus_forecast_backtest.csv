@@ -1,0 +1,4 @@
+model,backtest_mae,backtest_max_error,n_test_weeks
+Last week,55.0,99.0,4
+Trailing 4-week average,89.125,227.75,4
+Linear trend,118.14166666666756,223.40000000000146,4

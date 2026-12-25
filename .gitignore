@@ -1,0 +1,12 @@
+data/raw/
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/cleaned/orders_cleaned.csv
+.streamlit/secrets.toml
+
+inspect_output.txt
+
+inspect_output.txt

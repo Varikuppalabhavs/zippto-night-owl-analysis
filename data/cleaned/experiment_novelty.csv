@@ -1,0 +1,2 @@
+metric,control,free_delivery,difference,relative_lift_pct,ci95_low,ci95_high,p_value
+Change in weekly orders/user: last 2 weeks minus first 2,0.003923069562721271,-0.01827187411129017,-0.02219494367401144,,-0.027894280110003253,-0.016495607238019624,2.2989836538825506e-14
